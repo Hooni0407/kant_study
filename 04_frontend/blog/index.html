@@ -1,0 +1,161 @@
+<!-- -->
+<!-- 태그
+    <태그명></태그명>
+    <태그명 />
+-->
+    
+<!DOCTYPE html>
+<html lang="ko">
+<!-- <head> 메타 정보와 타이틀-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나의 블로그</title>
+</head>
+<!-- <body> 실제로 콘텐츠를 표현하는 영역 -->
+<body>
+    <h1>나의 블로그 제목</h1>
+    <p><img src="./images/minecraft.png" alt="내사진" width="200"/></p>
+    <!-- 이미지 삽입 코드 / alt코드를 통해 사진이 깨지더라도 설명이추가됨-->
+     <!-- <p><video src="https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4"
+        width="600"
+        autoplay
+        muted
+        loop
+        controls></video></p> -->
+    
+    <br/>
+    <br/>
+    <br/>
+    <p><b>프론트엔드 개발자가 되기 위한 일지</b>
+        프론트<strong>엔드 개발자가 되기 위한 일지</strong>
+        프론트엔드 개발자가 되기 위한 일지
+        프론트엔드 개발자가<br/> <br/>되기 위한 일지
+        <em>11111111111111프론트엔드 개발자가 되기 위한 일지</em>
+        프론트엔드 개발자가 되기 위한 <mark>일지</mark>
+        <u>프론트엔드</u> 개발자가 <span style="color: blueviolet;">되기</span> 위한 일지
+<!--
+    [사용한 태그 정리]
+
+    - <p>      : 문단을 만든다. 앞뒤에 기본 여백이 생긴다.
+    - <b>      : 중요 의미 없이 글자를 눈에 띄게 굵게 표시한다.
+    - <strong> : 중요한 내용임을 나타낸다. 보통 굵게 표시된다.
+    - <br/>    : 줄을 바꾼다. 닫는 태그가 없다.
+    - <em>     : 내용을 강조한다. 보통 기울임꼴로 표시된다.
+    - <mark>   : 형광펜처럼 배경색을 칠해 표시한다.
+    - <u>      : 글자에 밑줄을 긋는다. 링크와 헷갈리지 않게 주의한다.
+    - <span>   : 글자 일부를 묶어 스타일을 적용할 때 사용한다.
+
+    [속성]
+    - style="color: blueviolet;" : 글자색을 청보라색으로 바꾼다.
+
+    [참고]
+    - 코드에서 Enter로 줄을 바꿔도 화면에는 공백 한 칸으로 처리된다.
+-->
+
+        <br/>
+        <br/>
+        <br/>
+        <ol type="i"> <!-- type="I" or "i" : 숫자를 로마숫자로 표시함 -->
+            <li>Git & Github</li>
+            <li>python</li>
+            <li>Docker</li>
+        </ol>
+        <ul>
+            <li><a href="https://ko.wikipedia.org/" target="_blank">database</a></li>
+            <li>ML</li>
+        </ul>
+    </p>
+
+    <hr>
+    <p>
+        <h2>회원가입</h2>
+        <!--
+        GET Method = "zack"
+        user_id = "VIP"
+
+        https://URL/api/login?user_id=zack&grade=VIP
+
+        POST Method
+        https://URL/api/login
+        -->
+        <form action="#" method="get">
+            <p>
+                <label for="userNameId">이름* : </label>
+                <input type="text" id="userNameId" name="userName" placeholder="이름을 입력하세요(최대 20자)" required>
+                <!-- required : 필수 입력 조건 걸어주는 것-->
+            </p>
+            <p>
+                <label for="passwordId">비밀번호* : </label>
+                <input type="password" id="passwordId" name="pwd" required>
+                <!-- input type를 password로 지정하면 플레인텍스트로 표시가 안된다 (평문이 안된다.)-->
+            </p>
+            <p>
+                <label for="male">남성</label>
+                <input type="radio" id="male" name="gender" value="M">
+                <label for="female">여성</label>
+                <input type="radio" id="female" name="gender" value="F">
+            </p>
+            <!-- 체크박스 -->
+            <p>
+                <span>관심 기술 스택(중복 가능)</span>
+                <br/>
+                <label for="tech1">Database</label>
+                <input type="checkbox" id="tech1" name="techStack" value="database">
+                <label for="tech2">Python</label>
+                <input type="checkbox" id="tech2" name="techStack" value="python">
+                <label for="tech3">Next.js</label>
+                <input type="checkbox" id="tech3" name="techStack" value="next.js">
+            </p>
+
+            <p>
+                <label for="meailDomain">이메일 선택 : </label>
+                <select name="emailDomain" id="emailDomain">
+                    <option value="naver.com">naver.com</option>
+                    <option value="gmail.com" selected>gmail.com</option>
+                    <!-- 해당 옵션을 메인옵션으로 바꾸고 싶다면 value 뒤에 selected 작성-->
+                </select>
+            </p>
+
+            <p>
+                <label for="intro">자기소개</label>
+                <textarea name="intro" id="intro" rows="5" cols="30" placeholder="자기소개 입력해주세요."></textarea>
+            </p>
+
+            <p>
+                <label for="email">이메일 : </label>
+                <input type="email" id="email" name="email">
+                <!-- 이메일 입력칸에 이메일처럼 입력하지 않으면 에러를 내주는 타입 체크 코드-->
+                <br>
+                <label for="age">나이 : </label>
+                <input type="number" id="age" name="age">
+            </p>
+            
+            <p>
+                <input type="date" name="joinDate">
+            </p>
+
+            <p>
+                <button type="submit">가입</button>
+            </p>
+        </form>
+    </p>
+    <!-- 테이블 -->
+    <p>
+        <table border="2">
+            <tr>
+                <th>이름</th>
+                <th>점수</th>
+            </tr>
+            <tr>
+                <td>홍길동</td>
+                <td>70</td>
+            </tr>
+            <tr>
+                <td>이몽룡</td>
+                <td>90</td>
+            </tr>
+        </table>
+    </p>
+</body>
+</html>
