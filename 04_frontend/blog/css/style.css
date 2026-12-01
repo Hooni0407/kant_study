@@ -1,0 +1,72 @@
+/* 태그 선택자 */
+body {
+    background-color: #EEEEEE;
+    font-family: "Magun Gothic";
+    color: #071B2B;
+    line-height: 1.5; /* → 줄 간격 설정 */
+}
+
+/* 클래스 선택자 */
+.btn {      /* class 앞엔 .이 붙는다 ex) .btn */
+    border: none;
+    border-radius: 10px;
+    background-color: #167D8D;
+    color: #B9E4E8;
+    padding: 9px 20px;
+}
+
+/* 자손 선택자 */
+nav a {
+    color: #1d64b0;
+    text-decoration: none; /* 및줄 제거 */
+}
+
+/* 자식 선택자 */
+nav > ul > li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+/* 가상 클래스 */
+nav a:hover {
+    text-decoration: underline;
+    /* 마우스를 갖다댔을 때 밑줄이 생김 */
+}
+
+.profile-body {
+    width: min(100%, 300px);
+    margin: 10px auto; /* auto: 가운데로 자동정렬 */
+    border: 1px solid #1d64b0;
+    border-radius: 10px; /* 모따기 */
+    box-shadow: 0px 6px 20px #B9E4E8;
+    text-align: center; /* 박스 내 글자 정렬 */
+    background-color: cadetblue;
+}
+
+header {
+    display: flex;
+    justify-content: center;;
+    align-items: center;
+    border-bottom: 1px solid;
+}
+
+nav ul {
+    display: flex;
+    gap: 1.5rem;    /* 최상위 요소(<html>)의 글자 크기를 기준으로 하는 CSS 단위(0.5rem → 8px / 1rem → 16px) */
+    margin: 0;                   
+}
+
+.card-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.work-card {
+    flex: 1 1 100px;
+    border: 1px solid;
+    border-radius: 10px;
+    text-align: center;
+    background-color: blueviolet;
+    color: bisque;
+}
