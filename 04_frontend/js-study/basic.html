@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documkot</title>
+</head>
+<body>
+    <!-- onclick : 클릭 할 때마다 호출되는 이벤ㅌ, alert() 경고창 띄우기 -->
+    <button onclick="alert('Hello World')">헬로</button>    <!-- on : on이 붙을 때마다 뭐뭐할때마다 라고 읽으면 된다. --> <!-- html 문자열 방법 "", '', ``(백틱) -->
+
+    <p id="msg">클릭하기 전</p>
+    <button id="btn">클릭미</button>
+    <script>
+        // script 태그 안에선 모든 javascript문을 작성하면 된다.
+        const btn = document.querySelector('#btn');
+        btn.addEventListener('click', () => {
+            alert("클릭")
+            document.querySelector("#msg").textContent = "클릭했습니다."
+        });
+    </script>
+</body>
+</html>
