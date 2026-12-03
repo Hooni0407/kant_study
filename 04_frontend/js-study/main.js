@@ -160,7 +160,7 @@ while (amount < 10000) {
   if (months === 12) break;
 }
 
-console.log(`${months}개월 뒤에 ${Math.round(amount)                                                                               
+console.log(`${months}개월 뒤에 ${Math.round(amount)}`);
 // 배열에서 값을 하나씩
 const fruits = ["사과", "바나나", "귤"];
 for (const fruit of fruits) {
